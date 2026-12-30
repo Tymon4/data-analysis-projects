@@ -7,6 +7,7 @@ A collection of small, self-contained data analysis projects in Python. Each pro
 | # | Project | Description | Tools |
 |---|---------|-------------|-------|
 | 1 | [Real Wages in Argentina](01-argentina-real-wages/) | Inflation-adjusted wage trends and the impact of economic crises | pandas, matplotlib |
+| 2 | [Income and Wealth Distribution: World vs. Nation](02-redistribution-world-nation/) | Mean-to-median comparison of income and wealth inequality within and between countries | pandas, plotly |
 
 ## Repository Structure
 Each project lives in its own folder and contains:
